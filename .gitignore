@@ -38,3 +38,7 @@ Manuscript/_minted/*
 *.synctex.gz
 *.synctex.gz(busy)
 *.pdfsync
+BM_venv/
+
+.lake/
+brownian/
